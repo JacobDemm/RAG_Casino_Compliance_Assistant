@@ -4,7 +4,7 @@ A retrieval-augmented generation (RAG) assistant for gaming regulation and compl
 
 **Authors:** Jacob Demmons and Pranil Napit
 **Course project:** DSCI 6004 final project
-**Paper:** see `paper/` (add the PDF or link here)
+**Paper:** see `paper/`
 
 ## What this project does
 
@@ -16,13 +16,10 @@ The system answers compliance questions from 12 public regulatory documents. For
 
 ## Repository contents
 
-Adjust this list to match your repository.
-
 ```
 .
 ├── README.md
 ├── DSCI6004_Final_Project.ipynb   # full pipeline, Parts 1-7 (rename if yours differs)
-├── corpus/                        # the 12 source PDFs + manifest.csv
 ├── Results/
 │   ├── chunks.csv                 # 690 chunks with document, section, page labels
 │   ├── questions.csv              # 14 questions with reference answers
@@ -62,8 +59,6 @@ The 2003 FinCEN guidance cites a CFR number that has since been renumbered. We k
 ```
 pip install pypdf chromadb sentence-transformers ollama psutil pandas rouge-score bert-score matplotlib
 ```
-
-Add exact package versions here (`pip list` or `pip freeze`) so others can reproduce your environment.
 
 ## Models
 
@@ -136,10 +131,6 @@ The study covers 14 questions, two annotators with moderate agreement on some fl
 ## Notes on reuse
 
 Regulations change. Check the current text of any rule before relying on an answer from this system, since it is a research prototype and not legal advice.
-
-## Acknowledgments
-
-Add your AI-assistance disclosure here if your course requires one.
 
 ## License
 
