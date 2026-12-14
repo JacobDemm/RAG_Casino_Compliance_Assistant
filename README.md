@@ -139,4 +139,5 @@ Add a license (for example MIT) if you want others to reuse the code.
 ## Contributions
 
 **Jacob Demmons:** Conducted the retrieval and non-retrieval data, implemented ROUGE-L and BERTScore and scored each model, and filled out manual_scorer_A. 
+
 **Pranil Napit:** Dowloaded the csv files, cleaned the dataset, filled out the manual_scorer_B csv file, and analyzed the results.
