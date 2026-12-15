@@ -132,10 +132,6 @@ The study covers 14 questions, two annotators with moderate agreement on some fl
 
 Regulations change. Check the current text of any rule before relying on an answer from this system, since it is a research prototype and not legal advice.
 
-## License
-
-Add a license (for example MIT) if you want others to reuse the code.
-
 ## Contributions
 
 **Jacob Demmons:** Conducted the retrieval and non-retrieval data, implemented ROUGE-L and BERTScore and scored each model, and filled out manual_scorer_A. 
